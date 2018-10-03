@@ -1,7 +1,3 @@
-1. Flash bootloader
-2. Arduino IDE + Requirements
-3. Marlin Configuration
-
 # Flash bootloader to board
 Boards sold will come with the bootloader pre-installed. In most cases, these steps will not be necessary - but can be used to reflash the bootloader if required.
 
@@ -46,5 +42,5 @@ We will use the dfu-util software to flash the board, as it can be easily downlo
 
 ![terminal3](https://user-images.githubusercontent.com/5538631/46410213-2f08fb00-c757-11e8-872f-dcc6a1b06cba.PNG)
 
-13. After the download is completed succesfully, the status LED on the board should start to pulse repeatedly. This indicates the bootloader is now running correctly.
+13. After the download is completed successfully, the status LED on the board should start to pulse repeatedly. This indicates the bootloader is now running correctly.
 
