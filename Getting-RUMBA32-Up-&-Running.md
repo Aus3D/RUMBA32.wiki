@@ -41,3 +41,10 @@ We will use the dfu-util software to flash the board, as it can be easily downlo
 11. Copy the downloaded .bin file into the dfu-util folder:
 
 ![dfu_downloaded](https://user-images.githubusercontent.com/5538631/46410072-bdc94800-c756-11e8-8083-1a4de3cad944.PNG)
+
+12. Return to the command prompt and enter the line `dfu-util -a 0 -s 0x08000000:leave -D PicoPrint-Bootloader-v0.1.1.bin` - if the downloaded bootloader file name is different, be sure to change it.
+
+![terminal3](https://user-images.githubusercontent.com/5538631/46410213-2f08fb00-c757-11e8-872f-dcc6a1b06cba.PNG)
+
+13. After the download is completed succesfully, the status LED on the board should start to pulse repeatedly. This indicates the bootloader is now running correctly.
+
