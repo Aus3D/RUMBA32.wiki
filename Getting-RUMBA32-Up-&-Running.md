@@ -20,7 +20,11 @@ If not already installed, download and install a recent version of the [Arduino 
 
 3. Open the Arduino IDE. 
 
-4. In the "Tools" menu, configure the board:
+4. We need to install the Arduino SAMD core, for the compiler that it includes. Open the board manager ("Tools" > "Board" > "Boards Manager"), and locate "Arduino SAMD Boards" - install the latest version:
+
+![samd_install](https://user-images.githubusercontent.com/5538631/46449069-2cdf8480-c7c9-11e8-9300-326cbd619217.PNG) 
+
+5. In the "Tools" menu, configure the board:
     - Select `PICOPRINT F446VE` in the `Boards` list (`Board` > `STM32GENERIC for STM32 Boards`).
     - Set `USB` to `Serial [Virtual COM port, PA11/PA12 pins]`
     - Set `Serial communication` to `SerialUSB`
