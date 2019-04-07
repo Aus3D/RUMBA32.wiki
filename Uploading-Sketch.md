@@ -1,5 +1,5 @@
 # Method 1: Upload via USB DFU
-This method uploads from the Arduino IDE over a USB connection using the DFU protocol. This upload method is supported by a bootloader built-in to the STM32 microcontroller, and does not require any special bootloader to be running. The RUMBA32 board needs to be reset into bootloader mode for the upload to work.
+This method uploads from the Arduino IDE over a USB connection using the DFU protocol. This upload method is natively supported by the STM32 microcontroller and does not require any special bootloader/firmware to be running. RUMBA32 needs to be reset into bootloader mode for the upload to work.
 
 Arduino IDE setup:
 1. Set Upload Method to USB DFU (Tools > Upload Method > USB DFU)
@@ -19,7 +19,7 @@ Notes:
 * Requires USB to Serial adaptor
 * Board can be powered externally (12/24V etc.) or from USB-UART adaptor
 
-This method uploads from the Arduino IDE using one of the serial interfaces on the RUMBA32 board. This upload method is supported by a bootloader built-in to the STM32 microcontroller, and does not require any special bootloader to be running. The RUMBA32 board needs to be reset into bootloader mode for the upload to work.
+This method uploads from the Arduino IDE using one of the serial interfaces on the RUMBA32 board. This upload method is natively supported by the STM32 microcontroller and does not require any special bootloader/firmware to be running. RUMBA32 needs to be reset into bootloader mode for the upload to work.
 
 Arduino IDE setup:
 1. Set Upload Method to Serial (Tools > Upload Method > Serial)
