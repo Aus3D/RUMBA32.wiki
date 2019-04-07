@@ -26,8 +26,8 @@ Upload process:
 1. Press and hold RUMBA32 BOOT button.
 2. Press and release RUMBA32 RESET button.
 3. Release RUMBA32 BOOT button.
-4. RUMBA32 is now in hardware bootloader mode and will accept firmware upload via USART1 on EXP3 header. Press "Upload" in Arduino IDE.
-5. If correctly configured and connected, the upload should be successful:
+4. RUMBA32 is now in hardware bootloader mode and will accept firmware upload via USART1 on EXP3 header. 
+5. Press "Upload" in Arduino IDE. If correctly configured and connected, the upload should be successful:
 
 <p align="center">
   <img width="500" src="https://user-images.githubusercontent.com/5538631/55682046-07e0ef80-596d-11e9-9079-9531e01a63ff.png">
