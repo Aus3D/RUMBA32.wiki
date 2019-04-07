@@ -10,20 +10,25 @@ Arduino IDE setup:
 1. Set Upload Method to Serial (Tools > Upload Method > Serial)
 2. Connect USB-UART adaptor and identify+select the COM port it presents as (Tools > Port > COMX)
 
+<p align="center">
+  <img width="500" src="https://user-images.githubusercontent.com/5538631/55682035-d700ba80-596c-11e9-9a7d-da5e9c9765a7.png">
+</p>
+
 Hardware setup:
 1. Connect USB-UART adaptor to pins on EXP3 header as shown.
 2. Ensure board is powered, either via USB-UART adaptor, USB, or external power.
 
+<p align="center">
+  <img width="500" src="https://user-images.githubusercontent.com/5538631/55682020-5e016300-596c-11e9-8b6d-fba2d716d2ff.png">
+</p>
+
 Upload process:
-3. Press and hold RUMBA32 BOOT button.
-4. Press and release RUMBA32 RESET button.
-5. Release RUMBA32 BOOT button.
-6. RUMBA32 is now in hardware bootloader mode and will accept firmware upload via USART1 on EXP3 header. Press "Upload" in Arduino IDE.
-7. If correctly configured and connected, the upload should be successful:
+1. Press and hold RUMBA32 BOOT button.
+2. Press and release RUMBA32 RESET button.
+3. Release RUMBA32 BOOT button.
+4. RUMBA32 is now in hardware bootloader mode and will accept firmware upload via USART1 on EXP3 header. Press "Upload" in Arduino IDE.
+5. If correctly configured and connected, the upload should be successful:
 
-
-
-
-
-Place jumper across BOOT0 and 3V3.
-Connect USB-UART adaptor to USB port on computer.
+<p align="center">
+  <img width="500" src="https://user-images.githubusercontent.com/5538631/55682046-07e0ef80-596d-11e9-9079-9531e01a63ff.png">
+</p>
