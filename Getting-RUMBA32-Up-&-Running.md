@@ -1,36 +1,27 @@
 # Outline
-1. Flash bootloader (only required if board did not come with bootloader or bootloader erased)
-2. Configure Arduino IDE
-4. Download Marlin with RUMBA32 Support
-5. Configure Marlin 
-6. Upload Marlin to RUMBA32
+1. Install and configure Arduino IDE + stm32duino core
+2. Test uploading to RUMBA32
+3. Download and configure Marlin
+4. Upload Marlin to RUMBA32
 
-# Flash Bootloader
-Normally it is not necessary to flash the bootloader - this is done to boards before they are sold. However, if you need to re-flash the bootloader for any reason, instructions for doing so are [here](https://github.com/Aus3D/RUMBA32/wiki/Flash-Bootloader).
+# 1. Install and configure Arduino IDE + stm32duino core
+Follow the steps on the stm32duino wiki [here](https://github.com/stm32duino/wiki/wiki/Getting-Started). This covers installing the Arduino IDE, and installing the stm32duino core.
 
-# Configure Arduino IDE
-1. If not already installed, download and install a recent version of the [Arduino IDE](https://www.arduino.cc/en/Main/Software). This guide was written with version 1.8.5.
-2. Download the STM32GENERIC Core from [this page](https://github.com/chrissbarr/STM32GENERIC/tree/F446VE) ("Clone or Download" > "Download ZIP").
-3. Extract the folder, and place it in the Arduino Hardware folder (default "User\Documents\Arduino\Hardware"):
+If you want to flash RUMBA32 over USB (recommended), you will need to do these additional steps:
 
-![stm32generic](https://user-images.githubusercontent.com/5538631/46410701-eb16f580-c758-11e8-979b-cd4668fc5757.PNG)
+1. Download this dfu upload patch
+2. Extract the files
+3. Copy them over the stm32duino install
 
-4. Open the Arduino IDE. 
+# 2. Test uploading to RUMBA32
+Run through the steps on this page and check that you are able to succesfully compile and upload to your board.
 
-5. We need to install the Arduino SAMD core, for the compiler that it includes. Open the board manager ("Tools" > "Board" > "Boards Manager"), and locate "Arduino SAMD Boards" - install the latest version:
+# 3. Download and configure Marlin
+RUMBA32 is supported by the latest version of Marlin bugfix-2.0. Download Marlin and extract it somewhere you can access the files.
 
-![samd_install](https://user-images.githubusercontent.com/5538631/46449069-2cdf8480-c7c9-11e8-9300-326cbd619217.PNG) 
+Select RUMBA32 as the control board in Configuration.h.
 
-6. In the "Tools" menu, configure the board:
-    - Select `PICOPRINT F446VE` in the `Boards` list (`Board` > `STM32GENERIC for STM32 Boards`).
-    - Set `USB` to `Serial [Virtual COM port, PA11/PA12 pins]`
-    - Set `Serial communication` to `SerialUSB`
-    - Set `Upload method` to `USB DFU - Custom Bootloader (0x10000)`
+Otherwise configure as necessary.
 
-![arduino_settings](https://user-images.githubusercontent.com/5538631/46411047-ed2d8400-c759-11e8-9a04-6139cec9dc0a.PNG)
-
-# Download Marlin with RUMBA32 Support
-
-# Configure Marlin
-
-# Upload Marlin to RUMBA32
+# 4. Upload Marlin to RUMBA32
+Repeat the upload process as tested in step 2.
