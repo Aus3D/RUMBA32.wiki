@@ -4,7 +4,7 @@ _Neither of these upload methods depend on any special bootloader on the RUMBA32
 This method uploads from the Arduino IDE over a USB connection using the DFU protocol. This upload method is natively supported by the STM32 microcontroller and does not require any special bootloader/firmware to be running. RUMBA32 needs to be reset into bootloader mode for the upload to work.
 
 Arduino IDE setup:
-1. Open a test sketch (File > Examples > Basics > Blink)
+1. If you are testing the upload, open a test sketch (File > Examples > Basics > Blink). Otherwise, have the sketch you intend to upload open.
 2. Set Upload Method to USB DFU (Tools > Upload Method > DFU Upload)
 
 Hardware setup:
@@ -22,6 +22,8 @@ Upload process:
 </p>
 
 You can safely ignore the warning messages about "Invalid DFU suffix signature" - this warning will always appear, and does not mean that the upload failed. **If what you see looks like the above, congratulations - DFU upload is working! You are done with this section.**
+
+## Troubleshooting
 
 If the upload does fail, you will likely see something like the below:
 
@@ -62,8 +64,7 @@ If you can locate RUMBA32 in Device Manager, then we have confirmed that it is b
 7. Go back to the Device Manager, and check that you can still locate RUMBA32. Its name and position may have changed if the driver was changed.
    - If you can locate RUMBA32, try uploading from the Arduino IDE again.
    - If not, disconnect RUMBA32, reconnect it, put it back in DFU mode, and try the driver update again.
-
-
+   - If you still can't get upload to work, try a different USB port, or a different computer.
 
 # Method 2: Upload via Serial
 Notes:
@@ -73,8 +74,9 @@ Notes:
 This method uploads from the Arduino IDE using one of the serial interfaces on the RUMBA32 board. This upload method is natively supported by the STM32 microcontroller and does not require any special bootloader/firmware to be running. RUMBA32 needs to be reset into bootloader mode for the upload to work.
 
 Arduino IDE setup:
-1. Set Upload Method to Serial (Tools > Upload Method > Serial)
-2. Connect USB-UART adaptor and identify+select the COM port it presents as (Tools > Port > COMX)
+1. If you are testing the upload, open a test sketch (File > Examples > Basics > Blink). Otherwise, have the sketch you intend to upload open.
+2. Set Upload Method to Serial (Tools > Upload Method > Serial)
+3. Connect USB-UART adaptor and identify+select the COM port it presents as (Tools > Port > COMX)
 
 <p align="center">
   <img width="500" src="https://user-images.githubusercontent.com/5538631/55682035-d700ba80-596c-11e9-9a7d-da5e9c9765a7.png">
