@@ -19,13 +19,13 @@ Upload via USB is not supported by the stm32duino core at this time. If you want
 ```
 # DFU upload using dfu-util
 tools.dfuutil_upload.cmd=dfu-util
-tools.dfuutil_upload.path.windows={runtime.hardware.path}/tools/win/dfu-util
-tools.dfuutil_upload.path.macosx={runtime.hardware.path}/tools/macosx/dfu-util
-tools.dfuutil_upload.path.linux={runtime.hardware.path}/tools/linux/dfu-util
-tools.dfuutil_upload.path.linux64={runtime.hardware.path}/tools/linux64/dfu-util
+tools.dfuutil_upload.path.windows={runtime.tools.STM32Tools.path}/tools/win/dfu-util
+tools.dfuutil_upload.path.macosx={runtime.tools.STM32Tools.path}/tools/macosx/dfu-util
+tools.dfuutil_upload.path.linux={runtime.tools.STM32Tools.path}/tools/linux/dfu-util
+tools.dfuutil_upload.path.linux64={runtime.tools.STM32Tools.path}/tools/linux64/dfu-util
 tools.dfuutil_upload.upload.params.verbose=-d
 tools.dfuutil_upload.upload.params.quiet=
-tools.dfuutil_upload.upload.pattern="{path}/{cmd}" -a {upload.protocol} -s "{upload.address}:leave" -D "{build.path}/{build.project_name}.bin"
+tools.dfuutil_upload.upload.pattern="{path}/{cmd}" -a {upload.protocol} -s "{upload.address}:leave" -D "{build.path}/{build.project_name}.bin" -d {upload.device}
 ```
 3. Save and close the file.
 
@@ -39,6 +39,7 @@ tools.dfuutil_upload.upload.pattern="{path}/{cmd}" -a {upload.protocol} -s "{upl
 3dprinter.menu.upload_method.dfuutil_upload.upload.tool=dfuutil_upload
 3dprinter.menu.upload_method.dfuutil_upload.upload.protocol=0
 3dprinter.menu.upload_method.dfuutil_upload.upload.address=0x08000000
+3dprinter.menu.upload_method.dfuutil_upload.upload.device=,0483:df11
 ```
 3. Save and close the file.
 
