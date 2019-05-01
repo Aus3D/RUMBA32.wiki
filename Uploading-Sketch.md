@@ -1,4 +1,4 @@
-_Neither of these upload methods depend on any special bootloader on the RUMBA32 board. It is always possible to use these upload methods, provided everything is connected and configured correctly - i.e., there is no way to "brick" a RUMBA32 board._
+_Neither of these upload methods depend on any custom bootloader on the RUMBA32 board - they use the built-in STM bootloader which cannot be overwritten. It is always possible to use these upload methods, provided everything is connected and configured correctly - i.e., there is no way to "brick" a RUMBA32 board._
 
 # Method 1: Upload via USB DFU
 This method uploads from the Arduino IDE over a USB connection using the DFU protocol. This upload method is natively supported by the STM32 microcontroller and does not require any special bootloader/firmware to be running. RUMBA32 needs to be reset into bootloader mode for the upload to work.
