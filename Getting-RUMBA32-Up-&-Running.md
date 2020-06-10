@@ -1,3 +1,5 @@
+** The Arduino IDE is no longer the recommended way to compile and upload Marlin to these boards, and you will likely encounter problems trying to do so. The below instructions are pending update - please refer to the instructions [here](https://github.com/Aus3D/RUMBA32/issues/22#issuecomment-637216106) in the meantime. **
+
 # Table of contents
 1. [Install Arduino IDE & STM32duino Core](#arduino-setup)
 2. [Test Uploading](#uploading)
