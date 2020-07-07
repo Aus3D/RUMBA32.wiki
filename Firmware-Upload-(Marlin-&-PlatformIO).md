@@ -10,6 +10,7 @@ The minimum configuration necessary to use RUMBA32 is to change the following li
 L107:  #define SERIAL_PORT -1
 L131:  #define MOTHERBOARD BOARD_RUMBA32_V1_1
 ```
+Refer to the [Recommended Marlin Configuration](https://github.com/Aus3D/RUMBA32/wiki/Recommended-Marlin-Configuration) page for more detailed information.
 
 6. Open the PlatformIO panel, and locate the `env:rumba32` menu:
 
