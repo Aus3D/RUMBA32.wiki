@@ -1,5 +1,5 @@
 --------------------
-**_The Arduino IDE is no longer the recommended way to compile and upload Marlin to these boards, and you will likely encounter problems trying to do so. It is now recommended to use PlatformIO. Please refer to the instructions on the [Firmware Upload (Marlin & PlatformIO)](https://github.com/Aus3D/RUMBA32/wiki/Firmware-Upload-(Marlin-&-PlatformIO)) page._**
+**_The Arduino IDE is no longer the recommended way to compile and upload Marlin to these boards, and you will likely encounter problems trying to do so. It is now recommended to use PlatformIO. Please refer to the instructions on the [Firmware Upload (Marlin & PlatformIO)](https://github.com/Aus3D/RUMBA32/wiki/Marlin---Build-and-Upload-(PlatformIO)) page._**
 
 ------------------------------------------------------------------
 
